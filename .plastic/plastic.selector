@@ -1,0 +1,4 @@
+repository "Save the Crown - Rekik Degefa/Save the Crown - Rekik Degefa@20067550442883@cloud"
+  path "/"
+    br "/main"
+    co "/main"
